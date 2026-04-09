@@ -1,0 +1,23 @@
+{
+  "model_name": "CNN Banana Leaf Disease Classifier",
+  "created_at": "2025-11-12 11:55:25",
+  "img_size": [
+    224,
+    224
+  ],
+  "batch_size": 32,
+  "epochs_initial": 10,
+  "epochs_finetune": 5,
+  "val_accuracy": 0.8316583037376404,
+  "class_names": [
+    "Black_Sigatoka",
+    "Bract_Mosaic_Virus",
+    "Healthy",
+    "Insect_Pest",
+    "Moko_Disease",
+    "Panama_Disease",
+    "Yellow_Sigatoka"
+  ],
+  "checkpoint": "checkpoints/cnn_best.keras",
+  "model_path": "cnn_model.keras"
+}
